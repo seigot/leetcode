@@ -210,6 +210,8 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3947. Maximum Number of Items From Sale II  |  Greedy optimization  | [url](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/submissions/2206016399/) |
+| 3946. Maximum Number of Items From Sale I  |  0/1 Knapsack DP  | [url](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/submissions/2206007693/) |
 | 3360. Stone Removal Game  |  simulation  | [url](https://leetcode.com/problems/stone-removal-game/submissions/2203641093/) |
 | 3934. Smallest Unique Subarray  |  Rolling hash/Binary search/default dict  | [url](https://leetcode.com/problems/smallest-unique-subarray/submissions/2203476466/) |
 | 1352. Product of the Last K Numbers  |  accumulated sum/zero position  | [url](https://leetcode.com/problems/product-of-the-last-k-numbers/submissions/2203473508/) |
