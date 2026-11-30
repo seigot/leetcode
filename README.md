@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 1357. Apply Discount Every n Orders  |  HashMap/Simulation  | [url](https://leetcode.com/problems/apply-discount-every-n-orders/submissions/2206128027/) |
 | 2076. Process Restricted Friend Requests  |  Union Find  | [url](https://leetcode.com/problems/process-restricted-friend-requests/submissions/2206024114/) |
 | 3947. Maximum Number of Items From Sale II  |  Greedy optimization  | [url](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/submissions/2206016399/) |
 | 3946. Maximum Number of Items From Sale I  |  0/1 Knapsack DP  | [url](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/submissions/2206007693/) |
