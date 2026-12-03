@@ -210,6 +210,9 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 1203. Sort Items by Groups Respecting Dependencies  |  Topological Sort  | [url](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/submissions/2208406948/) |
+| 1202. Smallest String With Swaps  |  Union Find / Sort  | [url](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2208394925/) |
+| 1201. Ugly Number III  |  Binary Search / Inclusion-Exclusion Principle  | [url](https://leetcode.com/problems/ugly-number-iii/submissions/2208386608/) |
 | 1357. Apply Discount Every n Orders  |  HashMap/Simulation  | [url](https://leetcode.com/problems/apply-discount-every-n-orders/submissions/2206128027/) |
 | 2076. Process Restricted Friend Requests  |  Union Find  | [url](https://leetcode.com/problems/process-restricted-friend-requests/submissions/2206024114/) |
 | 3947. Maximum Number of Items From Sale II  |  Greedy optimization  | [url](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/submissions/2206016399/) |
