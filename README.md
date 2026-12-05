@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3884. First Matching Character From Both Ends  |  for/divide  | [url](https://leetcode.com/problems/first-matching-character-from-both-ends/submissions/2210315116/) |
 | 1203. Sort Items by Groups Respecting Dependencies  |  Topological Sort  | [url](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/submissions/2208406948/) |
 | 1202. Smallest String With Swaps  |  Union Find / Sort  | [url](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2208394925/) |
 | 1201. Ugly Number III  |  Binary Search / Inclusion-Exclusion Principle  | [url](https://leetcode.com/problems/ugly-number-iii/submissions/2208386608/) |
