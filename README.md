@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3561. Resulting String After Adjacent Removals  |  stack  | [url](https://leetcode.com/problems/resulting-string-after-adjacent-removals/submissions/2210317330/) |
 | 3884. First Matching Character From Both Ends  |  for/divide  | [url](https://leetcode.com/problems/first-matching-character-from-both-ends/submissions/2210315116/) |
 | 1203. Sort Items by Groups Respecting Dependencies  |  Topological Sort  | [url](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/submissions/2208406948/) |
 | 1202. Smallest String With Swaps  |  Union Find / Sort  | [url](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2208394925/) |
