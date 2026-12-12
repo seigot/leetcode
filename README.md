@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 2301. Match Substring After Replacement |  Brute Force ＋ HashSet  | [url](https://leetcode.com/problems/match-substring-after-replacement/submissions/2215717392/) |
 | 3732. Maximum Product of Three Elements After One Replacement |  sort/abs  | [url](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/submissions/2215716924/) |
 | 3983. Subsequence After One Replacement |  State-Compressed Dynamic Programming+Greedy  | [url](https://leetcode.com/problems/subsequence-after-one-replacement/submissions/2215714053/) |
 | 2295. Replace Elements in an Array |  greedy  | [url](https://leetcode.com/problems/replace-elements-in-an-array/submissions/2215713090/) |
