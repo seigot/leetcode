@@ -210,6 +210,9 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3732. Maximum Product of Three Elements After One Replacement |  sort/abs  | [url](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/submissions/2215716924/) |
+| 3983. Subsequence After One Replacement |  State-Compressed Dynamic Programming+Greedy  | [url](https://leetcode.com/problems/subsequence-after-one-replacement/submissions/2215714053/) |
+| 2295. Replace Elements in an Array |  greedy  | [url](https://leetcode.com/problems/replace-elements-in-an-array/submissions/2215713090/) |
 | 2256. Minimum Average Difference |  difference  | [url](https://leetcode.com/problems/minimum-average-difference/submissions/2215712090/) |
 | 2086. Minimum Number of Food Buckets to Feed the Hamsters  |  Greedy  | [url](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/submissions/2211107477/) |
 | 3561. Resulting String After Adjacent Removals  |  stack  | [url](https://leetcode.com/problems/resulting-string-after-adjacent-removals/submissions/2210317330/) |
