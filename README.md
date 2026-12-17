@@ -210,6 +210,8 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3872. Longest Arithmetic Sequence After Changing At Most One Element |  dp  | [url](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/submissions/2218913402/) |
+| 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element |  dp  | [url](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/submissions/2218893518/) |
 | 1992. Find All Groups of Farmland |  bfs  | [url](https://leetcode.com/problems/find-all-groups-of-farmland/submissions/2218890454/) |
 | 1844. Replace All Digits with Characters |  for/ord/char  | [url](https://leetcode.com/problems/replace-all-digits-with-characters/submissions/2215900101/) |
 | 2301. Match Substring After Replacement |  Brute Force ＋ HashSet  | [url](https://leetcode.com/problems/match-substring-after-replacement/submissions/2215717392/) |
