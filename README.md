@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 1961. Check If String Is a Prefix of Array Solved |  for  | [url](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2220755710/) |
 | 3872. Longest Arithmetic Sequence After Changing At Most One Element |  dp  | [url](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/submissions/2218913402/) |
 | 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element |  dp  | [url](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/submissions/2218893518/) |
 | 1992. Find All Groups of Farmland |  bfs  | [url](https://leetcode.com/problems/find-all-groups-of-farmland/submissions/2218890454/) |
