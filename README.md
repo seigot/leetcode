@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 2104. Sum of Subarray Ranges |  heap  | [url](https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2221584530/)  
 | 3500. Minimum Cost to Divide Array Into Subarrays |  Partition DP  | [url](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/submissions/2220765255/)  
 | 1961. Check If String Is a Prefix of Array Solved |  for  | [url](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2220755710/) |
 | 3872. Longest Arithmetic Sequence After Changing At Most One Element |  dp  | [url](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/submissions/2218913402/) |
