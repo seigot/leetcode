@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3545. Minimum Deletions for At Most K Distinct Characters |  sort/defaultdict  | [url](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2222913167/)  
 | 2060. Check if an Original String Exists Given Two Encoded Strings |  dfs/2pointers  | [url](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2221637947/)  
 | 2104. Sum of Subarray Ranges |  heap  | [url](https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2221584530/)  
 | 3500. Minimum Cost to Divide Array Into Subarrays |  Partition DP  | [url](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/submissions/2220765255/)  
