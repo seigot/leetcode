@@ -210,7 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
-| 319. Bulb Switcher |  isqrt  | [url](https://leetcode.com/problems/bulb-switcher/submissions/2223700615/)  
+| 319. Bulb Switcher |  isqrt, Integer Square Root  | [url](https://leetcode.com/problems/bulb-switcher/submissions/2223700615/)  
 | 2262. Total Appeal of A String |  Contribution Counting  | [url](https://leetcode.com/problems/total-appeal-of-a-string/submissions/2222943342/)  
 | 3545. Minimum Deletions for At Most K Distinct Characters |  sort/defaultdict  | [url](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2222913167/)  
 | 2060. Check if an Original String Exists Given Two Encoded Strings |  dfs/2pointers  | [url](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2221637947/)  
