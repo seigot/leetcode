@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3842. Toggle Light Bulbs |  sort/defaultdict/even  | [url](https://leetcode.com/problems/toggle-light-bulbs/submissions/2225423189/)  
 | 319. Bulb Switcher |  isqrt, Integer Square Root  | [url](https://leetcode.com/problems/bulb-switcher/submissions/2223704766/)  
 | 2262. Total Appeal of A String |  Contribution Counting  | [url](https://leetcode.com/problems/total-appeal-of-a-string/submissions/2222943342/)  
 | 3545. Minimum Deletions for At Most K Distinct Characters |  sort/defaultdict  | [url](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2222913167/)  
