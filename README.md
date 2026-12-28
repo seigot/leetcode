@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 3964. Minimum Lights to Illuminate a Road |  differential array  | [url](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2226352423/)  
 | 672. Bulb Switcher II |  brute force  | [url](https://leetcode.com/problems/bulb-switcher-ii/submissions/2225428128/)  
 | 3842. Toggle Light Bulbs |  sort/defaultdict/even  | [url](https://leetcode.com/problems/toggle-light-bulbs/submissions/2225423189/)  
 | 319. Bulb Switcher |  isqrt, Integer Square Root  | [url](https://leetcode.com/problems/bulb-switcher/submissions/2223704766/)  
