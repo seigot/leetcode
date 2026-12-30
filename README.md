@@ -210,6 +210,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 2053. Kth Distinct String in an Array |  defaultdict  | [url](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227795797/)  
 | 3964. Minimum Lights to Illuminate a Road |  differential array  | [url](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2226352423/)  
 | 672. Bulb Switcher II |  brute force  | [url](https://leetcode.com/problems/bulb-switcher-ii/submissions/2225428128/)  
 | 3842. Toggle Light Bulbs |  sort/defaultdict/even  | [url](https://leetcode.com/problems/toggle-light-bulbs/submissions/2225423189/)  
