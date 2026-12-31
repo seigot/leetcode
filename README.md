@@ -41,6 +41,7 @@ NeetCode
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
 | xx | xx | [url](-) |  |
+| Maximal Rectangle | dp | [url](-) |  |
 | Count of Smaller Numbers After Self | Sortedlist | [url](-) |  |
 | Closest Subsequence Sum | Meet in the Middle | [url](-) |  |
 | Distribute Elements Into Two Arrays II | SortedList | [url](-) |  |
