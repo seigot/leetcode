@@ -41,6 +41,8 @@ NeetCode
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
 | xx | xx | [url](-) |  |
+| Find the Kth Smallest Sum of a Matrix With Sorted Rows | dp | [url](-) |  |
+| Basic Calculator | Stack ＋ Expression Parsing | [url](-) |  |
 | Max Chunks to Make Sorted II | Prefix Max＋Suffix Min | [url](-) |  |
 | Maximal Rectangle | dp | [url](-) |  |
 | Count of Smaller Numbers After Self | Sortedlist | [url](-) |  |
