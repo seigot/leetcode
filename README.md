@@ -40,6 +40,9 @@ NeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| xx | xx | [url](-) |  |
+| Number of Pairs Satisfying Inequality | SortedList | [url](-) |  |
+| Fixed-Size Sliding Window + Hash Map + Incremental Score Update | Sliding window | [url](-) |  |
 | Substring with Concatenation of All Words | Sliding window | [url](-) |  |
 | Maximum Vacation Days | Dynamic Programming on Graphs | [url](-) |  |
 | Minimum Window Subsequence | dp | [url](-) |  |
