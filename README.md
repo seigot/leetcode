@@ -40,6 +40,7 @@ NeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| Substring with Concatenation of All Words | Sliding window | [url](-) |  |
 | Maximum Vacation Days | Dynamic Programming on Graphs | [url](-) |  |
 | Minimum Window Subsequence | dp | [url](-) |  |
 | Palindrome Removal | Interval dp | [url](-) |  |
