@@ -41,6 +41,8 @@ NeetCode
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
 | xx | xx | [url](-) |  |
+| Minimum Time to Finish the Race | DP, Pruning, Precomputation | [url](-) |  |
+| Distinct Subsequences II | One-dimensional dynamic programming (1-D DP) | [url](-) |  |
 | Find the Kth Smallest Sum of a Matrix With Sorted Rows | dp | [url](-) |  |
 | Basic Calculator | Stack ＋ Expression Parsing | [url](-) |  |
 | Max Chunks to Make Sorted II | Prefix Max＋Suffix Min | [url](-) |  |
