@@ -223,6 +223,7 @@ LeetCode
 
 | No. | 概要 | url | 備考 |
 | --- | --- | --- | --- |
+| 278. First Bad Version |  binary search  | [url](https://leetcode.com/problems/first-bad-version/submissions/2229226701/)  
 | 1791. Find Center of Star Graph |  defaultdict  | [url](https://leetcode.com/problems/find-center-of-star-graph/submissions/2228560359/)  
 | 2053. Kth Distinct String in an Array |  defaultdict  | [url](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227795797/)  
 | 3964. Minimum Lights to Illuminate a Road |  differential array  | [url](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2226352423/)  
